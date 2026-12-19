@@ -1,11 +1,11 @@
-import typing
+import os 
+from dotenv import load_dotenv
 
-BASE_URL = "http://localhost:11434"
-OLLAMA_KV_CACHE_TYPE = "f16" # a récupérer automatiquement de la source ollama
+load_dotenv() #Loading env variables when neccersay
 
-BYTES_PER_ELEMENT = {
-    "f16": 2.0,
-    "q8_0": 34 / 32,   # 1.0625
-    "q4_0": 18 / 32,   # 0.5625
-}
-#cache values for ollama 
+APP_NAME = "Ollama_context_manager"
+APP_VERSION = "0.1.0" #Majeur.mineur.feature
+
+#Ollama variables
+OLLAMA_URL = "http://localhost:11434"
+OLLAMA_FLASH_ATTENTION = "f16" #by default could be changed
